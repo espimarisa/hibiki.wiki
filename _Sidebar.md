@@ -1,4 +1,4 @@
-Hosting
+**Hosting Guide**
 
 [Introduction][1]
 
