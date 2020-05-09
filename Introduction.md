@@ -6,7 +6,7 @@ Things you'll need:
   - [Git][3] or a downloaded copy of Hibiki
   - An editor or IDE such as VSCode or nano
 
-Note: as of 8 May 2020, no Windows version of Rethink v2.4.0 is available to officially download. You should grab an older version using [this][3] URL if you're running Windows. 
+Note: as of 8 May 2020, no Windows version of Rethink v2.4.0 is available to officially download. You should grab an older version using [this][3] URL if you're running Windows.
 
 Once you've downloaded, installed, &amp; configured Node.js &amp; RethinkDB, you can [move on][5].
 
