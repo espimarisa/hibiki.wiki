@@ -2,11 +2,11 @@
 
 [Introduction][1]
 
-[Setup][2]
+[Hosting Setup][2]
 
-[Configuration][3]
+[Configuration File][3]
 
-[Dashboard Setup][4]
+[Dashboard Configuration][4]
 
 [1]: https://github.com/smolespi/Hibiki/wiki/Hosting-Introduction "Introduction"
 [2]: https://github.com/smolespi/Hibiki/wiki/Hosting-Setup "Setup"
