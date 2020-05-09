@@ -8,10 +8,10 @@ Things you'll need:
 
 Note: as of 8 May 2020, no Windows version of Rethink v2.4.0 is available to officially download. You should grab an older version using [this][3] URL if you're running Windows. 
 
-Once you've downloaded, installed, &amp; configured Node.js &amp; RethinkDB, you can move on. [➡][4]
+Once you've downloaded, installed, &amp; configured Node.js &amp; RethinkDB, you can [move on][5].
 
 [1]: https://nodejs.org "Node.js"
 [2]: https://rethinkdb.com/docs/install/ "RethinkDB"
 [3]: https://git-scm.com "git"
 [4]: https://download.rethinkdb.com/windows/rethinkdb-2.3.6.zip "RethinkDB v2.3.6"
-[5]: https://
+[5]: https://github.com/smolespi/Hibiki/wiki/Hosting-Configuration
