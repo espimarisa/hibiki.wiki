@@ -46,7 +46,7 @@ It's recommended to leave these as-is, unless you're changing tables.
   - tables - A list of tables for Setup.js to create.
 
 ## Voting Options
-Your instance won't probably won't using this as only the official instance is allowed on top.gg.
+Your instance won't probably be using this as only the official instance is allowed on top.gg.
   - auth - Webhook authorization code
   - port - Port for Voting.ext.js to listen on
 
