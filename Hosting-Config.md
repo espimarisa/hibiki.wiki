@@ -41,6 +41,7 @@ The bot will still function without these, as they aren't required. Some command
   - [dictionary][10] - Merriam-Webster collegiate API key for the define command.
   - [weather][11] - OpenWeatherMap API key for the weather command.
   - [osu][12] - osu! API key for the osu! command.
+  - [steam][13] - Steam web API key for steam/monitoring commands.
 
 ## RethinkDB Options
 It's recommended to leave these as-is, unless you're changing tables.
@@ -65,3 +66,4 @@ Your instance won't probably be using this as only the official instance is allo
 [10]: https://dictionaryapi.com/products/api-collegiate-dictionary "Merriam-Webster"
 [11]: https://openweathermap.org/appid "OpenWeatherMap"
 [12]: https://osu.ppy.sh/p/api "osu!"
+[13]: https://steamcommunity.com/dev/apikey "Steam"
