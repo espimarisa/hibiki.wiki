@@ -3,7 +3,7 @@ In order to configure guilds, you'll need the web dashboard setup at the moment.
 1) Be sure your cfg.json is configured properly.
 2) Either go to the IP:port directly or configure a reverse proxy.
 
-An example ngingx reverse proxy that works with Hibiki:
+An example nginx reverse proxy that works with Hibiki:
 
 ```NGINX
 server {
