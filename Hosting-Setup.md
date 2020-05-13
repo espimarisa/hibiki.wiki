@@ -1,6 +1,6 @@
-First, you'll need to grab a copy of Hibiki. You can either do so by downloading &amp; the zip from GitHub or by using git.
+First, you'll need to grab a copy of Hibiki. You can either do so by downloading the zip from GitHub &amp; extracting it or by using git.
 
-`git clone git@github.com:smolespi/Hibiki-v3.git`
+`git clone git@github.com:smolespi/Hibiki.git`
 
 Once you've got a copy of Hibiki downloaded &amp; extracted, navigate to it and create a file called `cfg.json` using your editor of choice. 
 
