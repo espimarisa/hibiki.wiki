@@ -14,4 +14,4 @@ Once you've downloaded, installed, &amp; configured Node.js &amp; RethinkDB, you
 [2]: https://rethinkdb.com/docs/install/ "RethinkDB"
 [3]: https://git-scm.com "git"
 [4]: https://download.rethinkdb.com/windows/rethinkdb-2.3.6.zip "RethinkDB v2.3.6"
-[5]: https://github.com/smolespi/Hibiki/wiki/Hosting-Configuration
+[5]: https://github.com/smolespi/Hibiki/wiki/Hosting-Setup
