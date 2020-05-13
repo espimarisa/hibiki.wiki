@@ -38,6 +38,9 @@ The bot will still function without these, as they aren't required. Some command
   - [topgg][7] - Top.gg API posting - keep it blank
   - [twitter][8] - Twitter Bearer token for the Twitter command
   - [weebsh][9] - Handles roleplay images. Will fallback to a single image without.
+  - [dictionary][10] - Merriam-Webster collegiate API key for the define command.
+  - [weather][11] - OpenWeatherMap API key for the weather command.
+  - [osu][12] - osu! API key for the osu! command.
 
 ## RethinkDB Options
 It's recommended to leave these as-is, unless you're changing tables.
@@ -59,3 +62,6 @@ Your instance won't probably be using this as only the official instance is allo
 [7]: https://top.gg/api/docs "top.gg"
 [8]: https://gearside.com/nebula/utilities/twitter-bearer-token-generator/ "Twitter Bearer"
 [9]: https://weeb.sh "weeb.sh"
+[10]: https://dictionaryapi.com/products/api-collegiate-dictionary "Merriam-Webster"
+[11]: https://openweathermap.org/appid "OpenWeatherMap"
+[12]: https://osu.ppy.sh/p/api "osu!"
