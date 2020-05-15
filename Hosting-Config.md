@@ -4,7 +4,7 @@ Required values are bolded.
   - **logchannel** - The bot's logging channel; will log bot events such as guild adds &amp; removals.
   - homepage - The bot's website (either a URL or IP). Used to tell some commands where to link to; Dashboard resides here.
   - **owners** - An array of 'privelaged' Discord user IDs. These users have access to owner commands such as eval. Only give to trustworthy users.
-  - **prefix** - The bot's default prefix.
+  - **prefixes** - An array of the bot's default prefixes.
   - support - The support server code.
   - **token** - Your bot's application token. Keep this secret.
 
