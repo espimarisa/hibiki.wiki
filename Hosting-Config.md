@@ -42,6 +42,8 @@ The bot will still function without these, as they aren't required. Some command
   - [weather][11] - OpenWeatherMap API key for the weather command.
   - [osu][12] - osu! API key for the osu! command.
   - [steam][13] - Steam web API key for steam/monitoring commands.
+  - [github][14] - GitHub personal access token for the GitHub command
+  - [dbots][15] - discord.bots.gg API posting - keep it blank
 
 ## RethinkDB Options
 It's recommended to leave these as-is, unless you're changing tables.
@@ -67,3 +69,5 @@ Your instance won't probably be using this as only the official instance is allo
 [11]: https://openweathermap.org/appid "OpenWeatherMap"
 [12]: https://osu.ppy.sh/p/api "osu!"
 [13]: https://steamcommunity.com/dev/apikey "Steam"
+[14]: https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line "GitHub"
+[15]: https://discord.bots.gg/docs/endpoints "dbots"
