@@ -20,7 +20,7 @@ That's it! You now have a basic instance of Hibiki running. Invite it, and try t
 <!-- docker when? -->
 Obviously, this isn't going to work very well for an instance aiming to be up 24/7. For that, it's recommended to use [PM2][2]. You can read their docs to learn how to get that up.
 
-However, this isn't all. If you'd like to take advantage of all of Hibiki's features, you cansetup the web dashboard. You can do so using [this guide][3].
+However, this isn't all. If you'd like to take advantage of all of Hibiki's features, you can setup the web dashboard. You can do so using [this guide][3].
 
 [1]: https://github.com/smolespi/Hibiki/wiki/Hosting-Config "Config File"
 [2]: https://pm2.keymetrics.io/ "PM2"
