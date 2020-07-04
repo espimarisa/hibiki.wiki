@@ -1,16 +1,16 @@
 **Hosting Guide**
 
-[Home][1]
+**[Home][1]**
 <br>
-[Quick Setup][2]
+**[Quick Setup][2]**
 <br>
-[1) Git and Node][3]
+**[Git and Node][3]**
 <br>
-[2) RethinkDB][4]
+**[RethinkDB][4]**
 <br>
-[3) Config File][5]
+**[Config File][5]**
 <br>
-[4) Running][6]
+**[Running][6]**
 <br>
 
 [1]: https://github.com/smolespi/Hibiki/wiki "Home"
