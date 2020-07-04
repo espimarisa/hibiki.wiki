@@ -1,6 +1,5 @@
-Hibiki relies on you to provide it with options and authentication data to run. This is fairly straight-forward, however some API keys are tricky to get.
+Hibiki relies on you to provide it with options and authentication data to run. This is fairly straight-forward and most API keys are free and easy to get.
 
-## Editing
 First, copy the example config file to another file called `config.js` by doing it manually or running `cp config.example.js config.js` on Linux/macOS. Once you've got this file made, you can start to edit it using your editor of choice.
 
 You'll notice that a lot of values are pre-filled. It's recommended that you leave these as-is, but there's an explanation of what exactly everything does below. Once you have everything configured, you can move on to running the bot.
