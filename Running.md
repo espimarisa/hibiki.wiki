@@ -5,6 +5,10 @@ To start Hibiki in development mode, be sure you have the database open, and the
 
 To run Hibiki in production mode (permanent hosting), be sure you have the database open, and run `npm start`. This will run Hibiki using pm2, and you can safely close the terminal running Node and it should continue run in the background. You should consider using [screen][2] on Linux to keep the database running.
 
+Do note that you should have pm2 installed globally if you're going to do this, so you can run `pm2 kill` and `pm2 restart`.
+
+`npm i -g pm2`
+
 If you aren't configuring the dashboard for a production environment, you're done!
 
 ## Reverse Proxy
