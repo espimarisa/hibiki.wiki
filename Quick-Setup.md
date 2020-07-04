@@ -2,7 +2,7 @@
 2) Clone the repository, install node modules using `npm i`
 3) Run RethinkDB and `npm run setup` to configure the DB
 4) Edit the config file's empty [options][1]
-5) Run the bot using `npm start` (or `npm run dev` for development mode)
+5) Run the bot using `npm start` (or `npm run dev` for development mode, be sure you have pm2 installed globally for prod)
 6) Optionally setup an [nginx reverse proxy][2] for the dash
 
 [1]: https://github.com/smolespi/Hibiki/wiki/Config-File "Options"
