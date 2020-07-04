@@ -1,4 +1,3 @@
-# Git and Node
 Assuming that you've gotten everything that you [need][1] you can go ahead and start setting up the bot.
 
 ## Cloning
