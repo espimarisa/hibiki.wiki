@@ -1,13 +1,13 @@
-##### [Home][1]
-<br>
+#### [Home][1]
+
 #### [Git and Node][2]
-<br>
+
 #### [RethinkDB][3]
-<br>
+
 #### [Config File][4]
-<br>
-##### [Running][5]
-<br>
+
+#### [Running][5]
+
 #### [Quick Setup][6]
 
 [1]: https://github.com/smolespi/Hibiki/wiki "Home"
