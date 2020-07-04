@@ -1,14 +1,14 @@
-#### [Home][1]
-
-#### [Git and Node][2]
-
-#### [RethinkDB][3]
-
-#### [Config File][4]
-
-#### [Running][5]
-
-#### [Quick Setup][6]
+[Home][1]
+<br>
+[Git and Node][2]
+<br>
+[RethinkDB][3]
+<br>
+[Config File][4]
+<br>
+[Running][5]
+<br>
+[Quick Setup][6]
 
 [1]: https://github.com/smolespi/Hibiki/wiki "Home"
 [2]: https://github.com/smolespi/Hibiki/wiki/Git-and-Node "Git and Node"
