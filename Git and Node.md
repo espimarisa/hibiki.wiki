@@ -20,6 +20,6 @@ Once you've got node modules installed, you can move onto setting up the databas
 
 [➡ Next Page (RethinkDB)][3]
 
-[1]: Home.md "Home"
+[1]: https://github.com/smolespi/Hibiki/wiki "Home"
 [2]: https://google.com "Google"
-[3]: RethinkDB.md "RethinkDB"
+[3]: https://github.com/smolespi/Hibiki/wiki/RethinkDB "RethinkDB"
