@@ -1,6 +1,7 @@
 **Hosting Guide**
 
 [Home][1]
+<br>
 [Quick Setup][2]
 <br>
 [1) Git and Node][3]
