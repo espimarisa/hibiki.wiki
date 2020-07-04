@@ -19,6 +19,6 @@ Doing so will create the core database files and output any errors if needed. On
 [➡ Next Page (Config File)][4]
 
 [1]: https://rethinkdb.com/docs/install/ "RethinkDB Install Guide"
-[2]: https:// "RethinkDB v2.3.6"
+[2]: (https://gofile.io/d/2vkTjg "RethinkDB v2.3.6"
 [3]: https://www.gnu.org/software/screen/ "Screen"
 [4]: https://github.com/smolespi/Hibiki/wiki/Config%20File "Config File"
