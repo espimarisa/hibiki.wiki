@@ -1,0 +1,10 @@
+# Quick Setup
+1) Install Git, Node.js, RethinkDB, and optionally nginx
+2) Clone the repository, install node modules using `npm i`
+3) Run RethinkDB and `npm run setup` to configure the DB
+4) Edit the config file's empty [options][1]
+5) Run the bot using `npm start` (or `npm run dev` for development mode)
+6) Optionally setup an [nginx reverse proxy][2] for the dash
+
+[1]: Config_File.md "Options"
+[2]: Running.md "Reverse Proxy"
