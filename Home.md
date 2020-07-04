@@ -1,4 +1,3 @@
-# Home
 Welcome! Here you'll find instructions on how to self-host an instance.
 
 This full guide goes over the details of everything. However, if you know how everything works and want a simple and to-the-point guide, you can read the [quick setup guide][1].
@@ -15,9 +14,9 @@ Once you've got all of these (instructions are fairly straightforward for Window
 
 [➡ Next Page (Git and Node)][6]
 
-[1]: Quick_Setup.md "Quick Setup"
+[1]: https://github.com/smolespi/Hibiki/wiki/Quick%20Setup "Quick Setup"
 [2]: https://git-scm.com/download/ "Git"
 [3]: https://nodejs.org/ "Node.js"
 [4]: https://rethinkdb.com "RethinkDB"
-[5]: RethinkDB.md "RethinkDB Instructions"
-[6]: Git_and_Node.md "Git and Node"
+[5]: https://github.com/smolespi/Hibiki/wiki/RethinkDB "RethinkDB Instructions"
+[6]: https://github.com/smolespi/Hibiki/wiki/Git%20and%20Node "Git and Node"

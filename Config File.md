@@ -1,4 +1,3 @@
-# Config File
 Hibiki relies on you to provide it with options and authentication data to run. This is fairly straight-forward, however some API keys are tricky to get.
 
 ## Editing
@@ -57,7 +56,7 @@ You can leave these as default, but you might have to tweak these depending on y
 ### Voting (voting)
 You won't be using any of this. Leave it as default.
 
-[1]: Running.md "Running"
+[1]: https://github.com/smolespi/Hibiki/wiki/Running "Running"
 [2]: https://abal.moe/Eris/docs/Client#function-editStatus "Eris Docs"
 [3]: https://discord.com/developers/applications "Dev Portal"
 [4]: https://passwordsgenerator.net/ "Password Generator"

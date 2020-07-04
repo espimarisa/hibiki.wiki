@@ -1,4 +1,3 @@
-# Running
 All that's left is running the bot and optionally configuring the dashboard to use an [nginx][1] proxy.
 
 ## Running Hibiki
