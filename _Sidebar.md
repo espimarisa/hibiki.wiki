@@ -2,13 +2,13 @@
 
 [Home][1]
 <br>
-[Git and Node][2]
+[1) Git and Node][2]
 <br>
-[RethinkDB][3]
+[2) RethinkDB][3]
 <br>
-[Config File][4]
+[3) Config File][4]
 <br>
-[Running][5]
+[4) Running][5]
 <br>
 [Quick Setup][6]
 
