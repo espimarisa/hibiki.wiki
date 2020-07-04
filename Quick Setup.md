@@ -5,5 +5,5 @@
 5) Run the bot using `npm start` (or `npm run dev` for development mode)
 6) Optionally setup an [nginx reverse proxy][2] for the dash
 
-[1]: https://github.com/smolespi/Hibiki/wiki/Config%20File "Options"
+[1]: https://github.com/smolespi/Hibiki/wiki/Config-File "Options"
 [2]: https://github.com/smolespi/Hibiki/wiki/Running "Reverse Proxy"

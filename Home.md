@@ -14,9 +14,9 @@ Once you've got all of these (instructions are fairly straightforward for Window
 
 [➡ Next Page (Git and Node)][6]
 
-[1]: https://github.com/smolespi/Hibiki/wiki/Quick%20Setup "Quick Setup"
+[1]: https://github.com/smolespi/Hibiki/wiki/Quick-Setup "Quick Setup"
 [2]: https://git-scm.com/download/ "Git"
 [3]: https://nodejs.org/ "Node.js"
 [4]: https://rethinkdb.com "RethinkDB"
 [5]: https://github.com/smolespi/Hibiki/wiki/RethinkDB "RethinkDB Instructions"
-[6]: https://github.com/smolespi/Hibiki/wiki/Git%20and%20Node "Git and Node"
+[6]: https://github.com/smolespi/Hibiki/wiki/Git-and-Node "Git and Node"
