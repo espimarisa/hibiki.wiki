@@ -18,7 +18,7 @@ Install all: `npm i`
 
 If you're going to be running Hibiki permanently or semi-permanently in a production environment, you might need to install pm2 globally. 
 
-`npm i -g pm2`. 
+`npm i -g pm2`
 
 This will let you restart the bot with `pm2 restart` or kill it with `pm2 kill`.
 
