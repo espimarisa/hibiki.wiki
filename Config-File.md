@@ -29,7 +29,7 @@ The dashboard won't be enabled unless these are properly set.
   - [cookiesecret][4] - A random secure secret for cookie generation. Keep this private.
   - secret - The bot application's oauth secret. Keep this private.
   - port - The port the dashboard should post to.
-  - [redirect_uri][3] - Redirect URI set in the bot oauth redirect settings. `http://localhost:your_port/login/callback`
+  - [redirect_uri][3] - Redirect URI set in the bot oauth redirect settings. `http://localhost:your_port/auth/callback`
 
 ### Eris options (options)
 These are any [Eris options][5] that will pass to the client.
