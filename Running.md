@@ -12,18 +12,18 @@ Do note that you should have pm2 installed globally if you're going to do this, 
 If you aren't configuring the dashboard for a production environment, you're done!
 
 ## Reverse Proxy
-If you're running Hibiki in a production environment, it's a good idea to set up an nginx reverse proxy so you don't have to navigate to the port. You can find instructions to install nginx on your OS online, but here's an example reverse proxy that works with Hibiki.
+If you're running Hibiki in a production environment, it's a good idea to set up an nginx reverse proxy so you don't have to navigate to a port to get to the dashboard. You can find instructions to install nginx on your OS online, but here's an example reverse proxy that works with Hibiki.
 
 ```NGINX
 server {
   listen 80;
   listen 443 ssl;
   server_name websitename;
-  # If you have SSL certs, uncomment & point to them
+  # If you have SSL certs from Cloudflare or Lets Encrypt, uncomment & point to them
   # ssl_certificate ssl/cert.pem;
   # ssl_certificate_key ssl/cert.key;
   location / {
-    # Change PORT to the port in config.js
+    # Change PORT to the port in config.json
     proxy_pass http://localhost:PORT;
     proxy_http_version 1.1;
     proxy_set_header Upgrade $http_upgrade;
