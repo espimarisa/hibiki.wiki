@@ -3,7 +3,7 @@ RethinkDB is fairly straight-forward to get up and running, however, availabilit
 ## Installation
 Most major Linux distributions are natively supported - you can read how to install them [here][1]. macOS is also natively supported via a DMG installer.
 
-However, if you're running Windows, you'll have to download an [older binary][2] as the latest version of RethinkDB hasn't been compiled properly for it yett.
+However, if you're running Windows, you'll have to download an [older binary][2] as the latest version of RethinkDB hasn't been compiled properly for it yet.
 
 ## Setup
 You can configure RethinkDB securely using options, but we won't touch on it in this guide. All we'll need for this is the ability to run it.
