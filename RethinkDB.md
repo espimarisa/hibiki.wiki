@@ -3,7 +3,7 @@ RethinkDB is fairly straight-forward to get up and running, however, availabilit
 ## Installation
 Most major Linux distributions are natively supported - you can read how to install them [here][1]. macOS is also natively supported via a DMG installer.
 
-However, if you're running Windows, you'll have to download an [older binary][2] as the latest version of RethinkDB hasn't been compiled properly for it as of July 2020.
+However, if you're running Windows, you'll have to download an [older binary][2] as the latest version of RethinkDB hasn't been compiled properly for it yett.
 
 ## Setup
 You can configure RethinkDB securely using options, but we won't touch on it in this guide. All we'll need for this is the ability to run it.
@@ -19,6 +19,6 @@ Doing so will create the core database files and output any errors if needed. On
 [➡ Next Page (Config File)][4]
 
 [1]: https://rethinkdb.com/docs/install/ "RethinkDB Install Guide"
-[2]: https://gofile.io/d/2vkTjg "RethinkDB v2.3.6"
+[2]: https://download.rethinkdb.com/repository/raw/windows/rethinkdb-2.3.6.zip "RethinkDB v2.3.6"
 [3]: https://www.gnu.org/software/screen/ "Screen"
 [4]: https://github.com/smolespi/Hibiki/wiki/Config-File "Config File"
